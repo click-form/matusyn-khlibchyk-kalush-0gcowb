@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Матусин хлібчик Калуш</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Матусин хлібчик</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button data-lang="uk" class="active">UA</button>
+                    <button data-lang="ru">RU</button>
+                    <button data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="contacts_page_title">Контакти</h1>
+                <p data-i18n="contacts_page_subtitle">Будемо раді бачити вас щодня</p>
+            </div>
+        </section>
+
+        <section class="contacts-section py-section">
+            <div class="container contacts-grid">
+                <div class="contacts-info-box">
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_addr_title">Адреса</h3>
+                        <p>бульвар Незалежності, 2, Калуш, Івано-Франківська область, Україна, 77300</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_phone_title">Телефон</h3>
+                        <p><a href="tel:+380663307356">+380663307356</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_hours_title">Графік роботи</h3>
+                        <p>Пн-Нд: 08:00 - 20:00</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_social_title">Соціальні мережі</h3>
+                        <p><a href="https://www.instagram.com/matusyna.pekarnya" target="_blank" rel="noopener">Instagram</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Кав’ярня-пекарня+Матусин+хлібчик+Калуш" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="map_btn">Відкрити у Google Maps</a>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-placeholder">
+                        <p data-i18n="map_placeholder">Кав’ярня-пекарня «Матусин хлібчик», бульвар Незалежності, 2, Калуш</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Кав’ярня-пекарня+Матусин+хлібчик+Калуш" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="map_link">Подивитися на карті Google</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3 data-i18n="footer_title">Кав’ярня-пекарня «Матусин хлібчик»</h3>
+                <p data-i18n="footer_addr">бульвар Незалежності, 2, Калуш, Івано-Франківська область, Україна, 77300</p>
+                <p>Телефон: <a href="tel:+380663307356">+380663307356</a></p>
+            </div>
+            <div class="footer-hours">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p data-i18n="footer_hours">Пн-Нд: 08:00 - 20:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 Матусин хлібчик. <span data-i18n="rights">Усі права захищено.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
